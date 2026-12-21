@@ -1,0 +1,8 @@
+.cache/
+bin/
+.env
+*.env
+
+dados/
+cidade.json
+.cidade-*
